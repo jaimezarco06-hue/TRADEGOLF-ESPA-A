@@ -10,3 +10,24 @@ body{height:100dvh;overflow:hidden;max-width:none;display:grid;grid-template-row
 .simple-home .home-photo{flex:0 0 42%;min-height:180px;max-height:430px}.simple-home .home-photo img{object-position:center 60%;filter:saturate(.6)}.simple-home .home-photo:after{display:none}.simple-welcome{text-align:center;padding:30px 6% 25px;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center}.simple-location{font-size:11px;letter-spacing:1.6px;color:#788272;margin:0 0 17px}.simple-home h1{font-size:clamp(42px,5vw,73px);line-height:1.1;letter-spacing:-1.6px}.simple-home h1 em{color:var(--green)}.simple-intro{font-size:16px;line-height:1.7;color:#69766e;margin:20px 0}.simple-discover{font-size:14px;border-bottom:1px solid #87957e;padding:5px 0;text-underline-offset:5px;transition:color .2s}.simple-discover:hover{color:#7b8b55}.simple-home .home-address{font-size:12px;padding:15px 0}.simple-home.active-page>div{animation:none}@media(max-width:700px){.simple-home .home-photo{height:28vh;flex:0 0 28vh;min-height:150px;max-height:260px}.simple-welcome{padding:27px 7%}.simple-location{font-size:10px;letter-spacing:1px}.simple-home h1{font-size:43px;max-width:330px}.simple-intro{font-size:15px;margin:18px 0}.simple-home .home-address{font-size:11px;text-align:center;align-items:center;gap:4px;padding:13px 0}}
 
 .swing-home{display:grid;place-items:center;background:#10261c;color:white}.swing-frame{position:relative;width:min(100%,calc((100dvh - 170px)*1.777));container-type:inline-size}.swing-frame img{display:block;width:100%;height:auto}.swing-flag{position:absolute;top:5.2%;left:19.6%;font-size:1.55cqw;line-height:1}.swing-origin{position:absolute;top:55.5%;left:5%;margin:0;color:white;font:700 2.4cqw/1 Arial,sans-serif;letter-spacing:.16em}.swing-origin small{font-size:.46em;letter-spacing:.12em;margin-left:.7em}header .brand-name{font:italic 700 23px/1 Arial,sans-serif;letter-spacing:-1px}@media(max-width:700px){.swing-origin{font-size:3.3cqw}.swing-home{background:linear-gradient(#10261c,#213d2d)}}
+
+.brand-name .flag-art,.swing-flag .flag-art{display:inline-block;width:1em;height:auto;vertical-align:middle}
+body:has(#inicio.active-page){grid-template-rows:0 minmax(0,1fr) 0}
+body:has(#inicio.active-page) header{position:absolute;inset:0 0 auto;background:transparent;color:white;justify-content:flex-end;pointer-events:none}
+body:has(#inicio.active-page) header .brand{display:none}
+body:has(#inicio.active-page) nav{background:#10261cd9;padding:5px 16px;border-radius:4px;pointer-events:auto}
+body:has(#inicio.active-page) nav a[aria-current]{color:white}
+body:has(#inicio.active-page) main{grid-row:2}
+body:has(#inicio.active-page) .page-controls{position:absolute;bottom:12px;right:3%;background:transparent;border:0;padding:0}
+body:has(#inicio.active-page) .page-controls :is(#previous-page,.page-state){display:none}
+.swing-home .swing-frame{width:100%;height:100%}
+.swing-frame>img{height:100%;width:100%;object-fit:fill}
+.mobile-headline{display:none}
+@media(max-aspect-ratio:1/1){
+.swing-frame>img{object-fit:cover;object-position:58% center}
+.swing-frame .swing-flag{display:none}
+body:has(#inicio.active-page) header{height:auto;justify-content:space-between;background:linear-gradient(#10261cf5,transparent);padding-bottom:22px}
+body:has(#inicio.active-page) header .brand{display:flex;pointer-events:auto}
+.swing-origin{top:auto;bottom:24%;left:5%;font-size:5vw}
+.mobile-headline{display:block;position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#10261c 18%);color:white;padding:13vh 5% 11vh;font:bold clamp(24px,6.6vw,46px)/1.08 Arial,sans-serif}
+}
